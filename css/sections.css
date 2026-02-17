@@ -1,0 +1,180 @@
+section {
+    padding: 5rem 0;
+    opacity: 0;
+    transform: translateY(30px);
+    transition: all 0.8s ease-out;
+}
+
+section.visible {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+section h2 {
+    font-size: 2rem;
+    color: #1a202c;
+    margin-bottom: 3rem;
+    position: relative;
+    display: inline-block;
+}
+
+section h2::after {
+    content: '';
+    position: absolute;
+    bottom: -8px;
+    left: 0;
+    width: 60px;
+    height: 3px;
+    background: #1a202c;
+}
+
+/* Experiences */
+.experience-item {
+    margin-bottom: 3rem;
+    padding-left: 2rem;
+    border-left: 2px solid #e2e8f0;
+    position: relative;
+}
+
+.experience-item::before {
+    content: '';
+    position: absolute;
+    left: -6px;
+    top: 0;
+    width: 10px;
+    height: 10px;
+    background: #1a202c;
+    border-radius: 50%;
+}
+
+.experience-header {
+    margin-bottom: 1rem;
+}
+
+.experience-title {
+    font-size: 1.2rem;
+    font-weight: 600;
+    color: #1a202c;
+}
+
+.experience-company {
+    color: #718096;
+    font-size: 1rem;
+}
+
+.experience-date {
+    color: #a0aec0;
+    font-size: 0.9rem;
+    margin-top: 0.3rem;
+}
+
+.experience-description {
+    color: #4a5568;
+    margin-top: 0.5rem;
+}
+
+/* Skills */
+.skills-container {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 2rem;
+}
+
+.skill-group h3 {
+    font-size: 1rem;
+    color: #1a202c;
+    margin-bottom: 1rem;
+    font-weight: 600;
+}
+
+.skill-list {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.5rem;
+}
+
+/* Case Studies */
+.case-study {
+    background: #f7fafc;
+    padding: 2rem;
+    margin-bottom: 2rem;
+    border-radius: 8px;
+    border-left: 4px solid #1a202c;
+    transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.case-study:hover {
+    transform: translateX(8px);
+    box-shadow: 0 40px 12px rgba(0,0,0,0.1);
+}
+
+.case-study h3 {
+    font-size: 1.3rem;
+    color: #1a202c;
+    margin-bottom: 0.5rem;
+}
+
+.case-meta {
+    display: flex;
+    gap: 1.5rem;
+    margin: 1rem 0;
+    flex-wrap: wrap;
+}
+
+.case-meta span {
+    font-size: 0.85rem;
+    color: #718096;
+}
+
+.case-meta strong {
+    color: #2d3748;
+}
+
+.case-section {
+    margin-top: 1.5rem;
+}
+
+.case-section h4 {
+    font-size: 1rem;
+    color: #2d3748;
+    margin-bottom: 0.5rem;
+    font-weight: 600;
+}
+
+.case-section p {
+    color: #4a5568;
+    line-height: 1.7;
+}
+
+.case-section ul {
+    margin-left: 1.5rem;
+    color: #4a5568;
+}
+
+.case-section li {
+    margin-bottom: 0.3rem;
+}
+
+/* Education */
+.education-card {
+    background: #1a202c;
+    color: white;
+    padding: 2rem;
+    border-radius: 8px
+}
+
+.education-card h3 {
+    font-size: 1.4rem;
+    margin-bottom: 0.5rem;
+}
+
+.education-card .degree {
+    font-size: 1.1rem;
+    margin: 0.5rem 0;
+    opacity: 0.9;
+}
+
+.education-card .honors {
+    font-weight: 600;
+    margin-top: 1rem;
+}

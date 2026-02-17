@@ -1,0 +1,61 @@
+.hero {
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    padding-top: 60px;
+    opacity: 0;
+    animation: fadeIn 1s forwards;
+}
+
+.hero-content h1 {
+    font-size: 3.5rem;
+    font-weight: 700;
+    color: #1a202c;
+    margin-bottom: 0.5rem;
+}
+
+.hero-content .subtitle {
+    font-size: 1.3rem;
+    color: #718096;
+    margin-bottom: 1.5rem;
+}
+
+.hero-content p {
+    max-width: 600px;
+    color: #4a5568;
+    font-size: 1.1rem;
+    margin-bottom: 2rem;
+}
+
+.cta-buttons {
+    display: flex;
+    gap: 1rem;
+}
+
+.btn {
+    padding: 0.8rem 1.8rem;
+    border-radius: 4px;
+    text-decoration: none;
+    font-weight: 500;
+    transition: all 0.3s;
+}
+
+.btn-primary {
+    background: #1a202c;
+    color: white;
+}
+
+.btn-primary:hover {
+    background: #2d3748;
+    transform: translateY(-2px);
+}
+
+.btn-secondary {
+    border: 2px solid #1a202c;
+    color: #1a202c;
+}
+
+.btn-secondary:hover {
+    background: #1a202c;
+    color: white;
+}
