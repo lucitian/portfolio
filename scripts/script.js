@@ -1,28 +1,29 @@
-$(window).on('beforeunload', function() {
-    $(window).scrollTop(0);
-})
+// Smooth Scroll
+document.querySelectorAll('a[href^="#"').forEach(anchor => {
+    anchor.addEventListener('click', function (e) {
+        e.preventDefault();
 
-$(document).ready(function () {
-    $('.navbar_content').click(test => {
-        var sectionId = test.target.innerHTML
-        $('html, body').animate({
-            scrollTop: $('#'+sectionId.toLowerCase()).offset().top
-        }, 500)
+        const target = document.querySelector(this.getAttribute('href'));
+        if (target) {
+            const offset=80;
+            const targetPosition = target.getBoundingClientRect().top + window.pageYOffset - offset;
+            window.scrollTo({
+                top: targetPosition,
+                behavior: 'smooth'
+            });
+        }
     });
-})
+});
 
-$(function () {
-    $('.navbar_options').click(function() {
-        $('.navbar_list').prev()
-        $('.bars').prop('checked', false)
+// Scroll Animations
+const observer = new IntersectionObserver((entries) => {
+    entries.forEach(entry => {
+        if (entry.isIntersecting) {
+            entry.target.classList.add('visible');
+        }
     });
-})
+}, { threshold: 0.1 });
 
-$(document).ready(function () {
-    $('.header_logo').click(home => {
-        $('html,body').animate({
-            scrollTop: 0
-        })
-    }) 
-
-})
+document.querySelectorAll('section').forEach(section => {
+    observer.observe(section);
+});
